@@ -1,0 +1,84 @@
+/* Tổng thể */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #efefef;
+  margin: 0;
+  padding: 0;
+  color: #4f4f4f;
+}
+
+header {
+  background-color: #4b4b4b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 60px;
+  color: white;
+}
+
+.logo {
+    padding-left: 0;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav .active a {
+  text-decoration: underline;
+}
+
+.content {
+    width: auto;
+    height: auto;
+    display: flex;
+
+}
+.text {
+    width: 50%;
+    height: auto;
+    float: left;
+}
+.image {
+    width: 50%;
+    height: auto;
+}
+.button1 {
+    text-align: center;
+}
+
+.content2 {
+    width: auto;
+    height: auto;
+    display: flex;
+    padding: 40px 60px ;
+    gap : 2%;
+
+}
+.widget {
+  background-color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  width: 33%;
+  border-radius: 2px;
+}
+
+.widget h3 {
+  color: #4f4f4f;
+}
+.footer {
+    height: auto;
+    width: auto;
+}
+
